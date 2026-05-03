@@ -1,0 +1,14 @@
+name: Merge To Main
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  confirm-merge:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Confirm merge
+        run: echo "Changes merged to main"
